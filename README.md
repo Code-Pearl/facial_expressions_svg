@@ -1,3 +1,3 @@
 # Expression Gallery - SVG Portrait Studio
-[!expression.png]{!expression}
+[!expression.png]{!expressions.png}
 featuring a crisp pen-and-ink SVG portrait with subtle outer-jawline stubble, smooth mouse tracking, full manual controls, and the 8-section monochrome expression gallery.
